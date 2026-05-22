@@ -1,0 +1,15 @@
+/* Write your CSS here */
+.not-found-bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  min-height: 100vh;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found-heading {
+  color: #ffffff;
+  font-size: 36px;
+  font-family: 'Bree Serif', serif;
+}

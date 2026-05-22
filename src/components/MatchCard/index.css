@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.match-card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.match-card:hover {
+  transform: scale(1.05);
+}
+
+.match-card-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.match-card-name {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.match-result {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.match-status {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.match-won {
+  color: #18ed66;
+}
+
+.match-lost {
+  color: #e31a1a;
+}

@@ -1,0 +1,59 @@
+/* Write your CSS here */
+.team-card {
+  background-color: #ffffff0a;
+  border: 1px solid #ffffff;
+  border-radius: 12px;
+  width: 250px;
+  height: 200px;
+  text-align: center;
+  transition: 0.3s;
+  padding: 10px;
+}
+
+.team-card:hover {
+  box-shadow: 0 0 20px 4px rgb(0, 195, 255);
+}
+
+.team-card-link {
+  text-decoration: none;
+  color: white;
+  padding: 15px;
+  display: block;
+}
+
+.team-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.team-name {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 680px) {
+  .team-card {
+    width: 160px;
+    height: 80px;
+  }
+
+  .team-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 8px;
+  }
+
+  .team-logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .team-card-link p {
+    font-size: 10px;
+    font-weight: 200;
+  }
+}
